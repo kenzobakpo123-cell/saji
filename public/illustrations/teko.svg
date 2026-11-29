@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi teko">
+  <g fill="none" stroke="#211e1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 124h150c0 66-28 106-75 106s-75-40-75-106Z" fill="#e9dcc6"/>
+    <path d="M112 124h150"/>
+    <path d="M262 142c34-6 54 12 48 38-4 20-20 28-42 24" />
+    <path d="M108 132c-30-4-46 10-44 30 2 16 16 24 34 22" />
+    <path d="M186 124v-20c0-12 14-20 34-20s34 8 34 20v20" />
+    <path d="M220 84V60M202 60h36" />
+    <path d="M300 92c12-16 28-20 40-14" opacity=".55"/>
+    <path d="M316 72c12-14 26-16 38-10" opacity=".55"/>
+  </g>
+  <g fill="#b44e2b" opacity=".75">
+    <circle cx="170" cy="132" r="5"/><circle cx="220" cy="140" r="5"/><circle cx="246" cy="128" r="4"/>
+  </g>
+</svg>

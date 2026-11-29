@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi ulekan">
+  <g fill="none" stroke="#211e1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 124h180c-4 78-36 122-90 122s-86-44-90-122Z" fill="#e5d4bb"/>
+    <ellipse cx="200" cy="124" rx="90" ry="22" fill="#fbf7ee"/>
+    <path d="M232 108L298 30" stroke-width="14"/>
+    <path d="M286 42c14-8 26-4 30 8-14 8-26 4-30-8Z" fill="#5e6b4a"/>
+    <path d="M150 108c-8-18 4-32 18-28" opacity=".5"/>
+  </g>
+  <g fill="#b44e2b" opacity=".85">
+    <path d="M172 122c10-14 22-14 28 0-10 12-20 12-28 0Z"/>
+    <path d="M206 130c10-14 22-14 28 0-10 12-20 12-28 0Z"/>
+    <circle cx="186" cy="150" r="4"/><circle cx="224" cy="152" r="4"/>
+  </g>
+</svg>

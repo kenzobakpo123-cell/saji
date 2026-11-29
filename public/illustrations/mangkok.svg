@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi mangkok">
+  <g fill="none" stroke="#211e1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 138h224c-6 70-48 110-112 110S94 208 88 138Z" fill="#e9dcc6"/>
+    <ellipse cx="200" cy="138" rx="112" ry="24" fill="#fbf7ee"/>
+    <path d="M118 132c28 18 136 18 164 0" opacity=".45"/>
+    <path d="M170 84l-34-52M198 82l-18-58" />
+    <path d="M230 70c10-16 26-22 42-18" opacity=".55"/>
+    <path d="M260 54c10-14 24-18 36-12" opacity=".55"/>
+  </g>
+  <g fill="#b44e2b" opacity=".75">
+    <circle cx="162" cy="135" r="5"/><circle cx="214" cy="145" r="5"/><circle cx="248" cy="132" r="4"/>
+  </g>
+  <g fill="#5e6b4a" opacity=".75">
+    <path d="M180 118c8-12 18-12 24 0-10 8-18 8-24 0Z"/><path d="M224 128c8-12 18-12 24 0-10 8-18 8-24 0Z"/>
+  </g>
+</svg>
