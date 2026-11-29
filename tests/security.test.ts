@@ -9,14 +9,14 @@ import {
 } from "@/lib/security";
 
 function post(headers: Record<string, string> = {}) {
-  return new NextRequest("https://saji.vercel.app/api/auth/login", {
+  return new NextRequest("https://saji-resep.vercel.app/api/auth/login", {
     method: "POST",
     headers,
   });
 }
 
 beforeAll(() => {
-  process.env.APP_URL = "https://saji.vercel.app";
+  process.env.APP_URL = "https://saji-resep.vercel.app";
 });
 
 describe("keamanan dasar", () => {
@@ -36,7 +36,7 @@ describe("keamanan dasar", () => {
   });
 
   it("hanya menerima origin yang sama", () => {
-    expect(validOrigin(post({ origin: "https://saji.vercel.app" }))).toBe(true);
+    expect(validOrigin(post({ origin: "https://saji-resep.vercel.app" }))).toBe(true);
     expect(validOrigin(post({ origin: "https://jahat.example" }))).toBe(false);
     expect(validOrigin(post({ "sec-fetch-site": "same-origin" }))).toBe(true);
     expect(validOrigin(post())).toBe(false);

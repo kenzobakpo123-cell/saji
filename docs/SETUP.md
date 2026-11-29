@@ -35,7 +35,7 @@ node scripts/generate-icons.mjs
 
 ## Production
 
-- Set `APP_URL` ke HTTPS canonical, misalnya `https://saji.vercel.app`.
+- Set `APP_URL` ke HTTPS canonical, misalnya `https://saji-resep.vercel.app`.
 - Set `DATABASE_URL`, `JWT_SECRET`, `ARCJET_KEY`, `RESEND_API_KEY`, dan `EMAIL_FROM` di platform hosting.
 - Build command: `npm run build:vercel`.
 - Cek `/api/health` setelah deploy.

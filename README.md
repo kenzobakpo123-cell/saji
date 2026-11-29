@@ -4,7 +4,7 @@
 
 Saji adalah katalog resep Indonesia yang bisa dipakai sambil memasak: takaran mengikuti jumlah porsi, langkah bisa dijalani satu per satu lewat mode masak, dan bahan bisa dikirim ke daftar belanja tanpa perlu akun.
 
-- **Live:** https://saji.vercel.app
+- **Live:** https://saji-resep.vercel.app
 - **Kode:** https://github.com/kenzobakpo123-cell/saji
 - **Status:** bisa dipakai publik, bebas diraih lewat PWA
 
@@ -101,6 +101,6 @@ tests/               pengujian unit untuk logika dan keamanan
 
 ## Penempatan
 
-Build command di Vercel: `npm run build:vercel`, yang menjalankan `prisma migrate deploy` lalu `next build`. Environment production memakai `APP_URL=https://saji.vercel.app`. Pemeriksaan kesehatan tersedia di `/api/health`.
+Build command di Vercel: `npm run build:vercel`, yang menjalankan `prisma migrate deploy` lalu `next build`. Environment production memakai `APP_URL=https://saji-resep.vercel.app`. Pemeriksaan kesehatan tersedia di `/api/health`.
 
 Dokumentasi tambahan ada di [`docs/SETUP.md`](docs/SETUP.md) dan [`docs/SECURITY-RUNBOOK.md`](docs/SECURITY-RUNBOOK.md).
