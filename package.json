@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@arcjet/next": "^1.16.0",
-    "@prisma/client": "^6.0.0",
+    "@prisma/client": "^7.10.1",
     "bcryptjs": "^2.4.3",
     "jose": "^5.9.6",
     "next": "^16.4.6",
